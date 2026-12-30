@@ -13,6 +13,22 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Noto+Serif+TC:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23FDFCFB'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' text-anchor='middle' fill='%234D3533'%3EM%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css?v=3">
+<style>
+/* dubbing carousel (inline, authoritative) */
+.dw-grid{display:flex;gap:16px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;
+  -webkit-overflow-scrolling:touch;scrollbar-width:none;overscroll-behavior-x:contain;padding:4px 2px 6px;margin-top:18px}
+.dw-grid::-webkit-scrollbar{display:none}
+.dw-item{flex:0 0 86%;scroll-snap-align:center;min-width:0}
+@media (min-width:900px){.dw-item{flex:0 0 min(540px,62%)}}
+.dw-nav{display:flex;justify-content:center;gap:10px;margin:18px 0 0}
+.dw-btn{width:44px;height:44px;border-radius:999px;border:1px solid var(--hairline);background:transparent;
+  color:var(--ink);font-size:17px;line-height:1;cursor:pointer;display:grid;place-items:center}
+.dw-btn:active{background:rgba(77,53,51,.06)}
+.dw-hint{text-align:center;font-size:12px;letter-spacing:.08em;color:rgba(77,53,51,.55);margin:10px 0 0}
+/* accordion tap reliability */
+.rc-jphase-box{touch-action:manipulation;-webkit-tap-highlight-color:transparent;cursor:pointer}
+.rc-jphase-steps[hidden]{display:none !important}
+</style>
 </head>
 <body>
 <main class="card">
@@ -234,7 +250,14 @@
     });
   })();
 </script>
+<script>
+  (function(){
+    document.querySelectorAll('.rc-jphase-box').forEach(function(box){
+      box.addEventListener('touchend', function(e){ e.preventDefault(); box.click(); }, {passive:false});
+    });
+  })();
+</script>
 <script async src="https://www.instagram.com/embed.js"></script>
-<script src="app.js?v=2"></script>
+<script src="app.js?v=3"></script>
 </body>
 </html>
