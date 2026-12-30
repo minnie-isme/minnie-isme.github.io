@@ -22,11 +22,11 @@ a{color:inherit}
 .bi-en{display:block;font-size:.72em;font-weight:400;line-height:1.5;color:var(--ink-2);margin-top:3px}
 
 /* header */
-.file-header h1{font-family:var(--display);font-size:34px;font-weight:500;line-height:1.22;margin:0;letter-spacing:.01em}
+.file-header h1{font-family:"Cormorant Garamond",Georgia,"PingFang TC","Noto Sans TC",sans-serif;font-size:34px;font-weight:600;line-height:1.22;margin:0;letter-spacing:.01em}
 .h1-en{display:block;font-family:var(--sans);font-size:17px;font-weight:600;letter-spacing:.01em;margin-top:8px;color:var(--ink)}
 .file-fact{margin:12px 0 0;font-size:17px;color:var(--ink)}
 .file-intro{margin:12px 0 0;font-size:16px;line-height:1.85;color:var(--ink);max-width:46em}
-@media (min-width:760px){.file-header h1{font-size:40px}}
+@media (min-width:760px){.file-header h1{font-size:36px}}
 
 .rc-hl{background:#ffe98a;border-radius:3px;padding:0 2px}
 .rc-ul{position:relative;white-space:nowrap}
